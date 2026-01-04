@@ -2,6 +2,8 @@
 
 Welcome to the Network Monitoring Dashboard documentation wiki. This index provides an overview of all available documentation.
 
+**Repository:** [VanillyNeko/network-monitoring-tool](https://github.com/VanillyNeko/network-monitoring-tool)
+
 ## 📚 Documentation Overview
 
 ### Getting Started
@@ -48,11 +50,12 @@ Welcome to the Network Monitoring Dashboard documentation wiki. This index provi
 
 ```
 docs/
-├── README.md (this file)
+├── WIKI_INDEX.md          - This documentation index
 ├── KEYCLOAK_SETUP.md      - Keycloak authentication setup
 ├── PROVIDER_SETUP.md      - Provider configuration guide
 ├── DISCORD_SETUP.md       - Discord webhook setup
 ├── PM2_SETUP.md           - PM2 process management
+├── EMBEDDING.md           - Embedding dashboard as widget/iframe
 ├── TROUBLESHOOTING.md     - Common issues and solutions
 └── API.md                 - API endpoint documentation
 ```
@@ -182,15 +185,14 @@ When updating between versions, check for:
 ## 📞 Support
 
 For issues, questions, or contributions:
-- Open a GitHub issue
+- Open a [GitHub issue](https://github.com/VanillyNeko/network-monitoring-tool/issues)
 - Review existing documentation
 - Check troubleshooting guide
 - Review logs for errors
 
 ---
 
-**Last Updated:** 2025-01-03
-
+**Repository:** [VanillyNeko/network-monitoring-tool](https://github.com/VanillyNeko/network-monitoring-tool)  
+**Last Updated:** 2025-01-04  
 **Documentation Version:** 1.0
-
 
