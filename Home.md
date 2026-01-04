@@ -1,85 +1,83 @@
-# Network Monitoring Dashboard - Wiki Index
+# Home
 
-Welcome to the Network Monitoring Dashboard documentation wiki. This index provides an overview of all available documentation.
+Welcome to the Network Monitoring Dashboard documentation wiki. This is the main index for all available documentation.
 
-**Repository:** [VanillyNeko/network-monitoring-tool](https://github.com/VanillyNeko/network-monitoring-tool)
+**Repository:** [VanillyNeko/network-monitoring-tool](https://github.com/VanillyNeko/network-monitoring-tool)  
+**Main README:** [View on GitHub](https://github.com/VanillyNeko/network-monitoring-tool/blob/main/README.md)
 
 ## 📚 Documentation Overview
 
 ### Getting Started
 
-- **[README.md](#readme)** - Main project README with quick start guide
-- **[Installation Guide](#installation)** - Step-by-step installation instructions
-- **[Quick Start Guide](#quick-start)** - Get up and running in 5 minutes
+- **[Installation](Installation)** - Complete step-by-step installation guide
+- **[Quick Start](#quick-start)** - Get up and running in 5 minutes
 
 ### Setup Guides
 
-- **[Keycloak Setup](KEYCLOAK_SETUP.md)** - Complete guide to setting up Keycloak authentication
-- **[Provider Setup](PROVIDER_SETUP.md)** - Configure T-Mobile, AT&T, UniFi, and other providers
-- **[Discord Setup](DISCORD_SETUP.md)** - Set up Discord webhook notifications
-- **[PM2 Setup](PM2_SETUP.md)** - Process management with PM2
+- **[Keycloak Setup](Keycloak-Setup)** - Complete guide to setting up Keycloak authentication
+- **[Provider Setup](Provider-Setup)** - Configure T-Mobile, AT&T, UniFi, and other providers
+- **[Discord Setup](Discord-Setup)** - Set up Discord webhook notifications
+- **[PM2 Setup](PM2-Setup)** - Process management with PM2
+- **[Embedding](Embedding)** - Embedding dashboard as widget/iframe
 
 ### Reference
 
-- **[API Documentation](API.md)** - Complete API endpoint reference
+- **[API Documentation](API)** - Complete API endpoint reference
 - **[Configuration Reference](#configuration)** - All configuration options explained
-- **[Troubleshooting Guide](TROUBLESHOOTING.md)** - Common issues and solutions
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🚀 Quick Links
 
 ### For First-Time Users
 
-1. Start with the [README.md](../README.md)
-2. Follow [Installation](#installation) steps
-3. Configure your first provider: [Provider Setup](PROVIDER_SETUP.md)
-4. Set up PM2: [PM2 Setup](PM2_SETUP.md)
+1. Start with the [Installation](Installation) guide
+2. Configure your first provider: [Provider Setup](Provider-Setup)
+3. Set up PM2: [PM2 Setup](PM2-Setup)
 
 ### For Administrators
 
-1. Set up authentication: [Keycloak Setup](KEYCLOAK_SETUP.md)
-2. Configure notifications: [Discord Setup](DISCORD_SETUP.md)
+1. Set up authentication: [Keycloak Setup](Keycloak-Setup)
+2. Configure notifications: [Discord Setup](Discord-Setup)
 3. Review security: [Security Best Practices](#security)
 
 ### For Developers
 
-1. API reference: [API Documentation](API.md)
+1. API reference: [API Documentation](API)
 2. Configuration options: [Configuration Reference](#configuration)
-3. Contributing: See README.md
+3. Contributing: See [main README](https://github.com/VanillyNeko/network-monitoring-tool/blob/main/README.md)
 
-## 📖 Documentation Structure
+## 📖 Wiki Pages
 
-```
-docs/
-├── WIKI_INDEX.md          - This documentation index
-├── KEYCLOAK_SETUP.md      - Keycloak authentication setup
-├── PROVIDER_SETUP.md      - Provider configuration guide
-├── DISCORD_SETUP.md       - Discord webhook setup
-├── PM2_SETUP.md           - PM2 process management
-├── EMBEDDING.md           - Embedding dashboard as widget/iframe
-├── TROUBLESHOOTING.md     - Common issues and solutions
-└── API.md                 - API endpoint documentation
-```
+- **[Home](Home)** - This page (documentation index)
+- **[Installation](Installation)** - Complete installation guide
+- **[Keycloak Setup](Keycloak-Setup)** - Keycloak authentication setup
+- **[Provider Setup](Provider-Setup)** - Provider configuration guide
+- **[Discord Setup](Discord-Setup)** - Discord webhook setup
+- **[PM2 Setup](PM2-Setup)** - PM2 process management
+- **[Embedding](Embedding)** - Embedding dashboard as widget/iframe
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[API](API)** - API endpoint documentation
 
 ## 🎯 Common Tasks
 
 ### Setting Up a New Installation
 
-1. **[Installation](#installation)** - Install dependencies
-2. **[Provider Setup](PROVIDER_SETUP.md)** - Configure providers
-3. **[PM2 Setup](PM2_SETUP.md)** - Set up process management
-4. **[Keycloak Setup](KEYCLOAK_SETUP.md)** - (Optional) Add authentication
-5. **[Discord Setup](DISCORD_SETUP.md)** - (Optional) Add notifications
+1. **[Installation](Installation)** - Complete installation steps
+2. **[Provider Setup](Provider-Setup)** - Configure providers
+3. **[PM2 Setup](PM2-Setup)** - Set up process management
+4. **[Keycloak Setup](Keycloak-Setup)** - (Optional) Add authentication
+5. **[Discord Setup](Discord-Setup)** - (Optional) Add notifications
 
 ### Adding a New Provider
 
-1. Review [Provider Setup](PROVIDER_SETUP.md)
+1. Review [Provider Setup](Provider-Setup)
 2. Find your provider's API endpoint
 3. Add configuration to `config.json`
 4. Test and verify
 
 ### Troubleshooting
 
-1. Check [Troubleshooting Guide](TROUBLESHOOTING.md)
+1. Check [Troubleshooting](Troubleshooting) guide
 2. Review application logs
 3. Test API endpoints manually
 4. Check configuration syntax
@@ -142,9 +140,9 @@ See individual setup guides for detailed configuration options.
 ### Resources
 
 1. **Documentation** - Review relevant guides
-2. **Troubleshooting** - Check [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+2. **Troubleshooting** - Check [Troubleshooting](Troubleshooting) guide
 3. **Logs** - Review application logs
-4. **GitHub Issues** - Open an issue for bugs
+4. **GitHub Issues** - [Open an issue](https://github.com/VanillyNeko/network-monitoring-tool/issues) for bugs
 
 ### Before Asking for Help
 
@@ -156,7 +154,7 @@ See individual setup guides for detailed configuration options.
 
 ## 📝 Contributing
 
-Contributions are welcome! See the main README.md for contribution guidelines.
+Contributions are welcome! See the [main README](https://github.com/VanillyNeko/network-monitoring-tool/blob/main/README.md) for contribution guidelines.
 
 ### Documentation Contributions
 
