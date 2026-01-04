@@ -114,7 +114,7 @@ Add at least one provider to monitor. Example:
 }
 ```
 
-See [PROVIDER_SETUP.md](PROVIDER_SETUP.md) for detailed provider configuration.
+See [Provider Setup](Provider-Setup) for detailed provider configuration.
 
 #### 2. Session Secret
 
@@ -157,7 +157,7 @@ Add to `config.json`:
 }
 ```
 
-See [DISCORD_SETUP.md](DISCORD_SETUP.md) for setup instructions.
+See [Discord Setup](Discord-Setup) for setup instructions.
 
 #### 5. Optional: Keycloak Authentication
 
@@ -177,7 +177,7 @@ See [DISCORD_SETUP.md](DISCORD_SETUP.md) for setup instructions.
 }
 ```
 
-See [KEYCLOAK_SETUP.md](KEYCLOAK_SETUP.md) for detailed setup.
+See [Keycloak Setup](Keycloak-Setup) for detailed setup.
 
 #### 6. Optional: Embedding
 
@@ -281,7 +281,7 @@ npm run pm2:logs     # View logs in real-time
 npm run pm2:status   # Check application status
 ```
 
-See [PM2_SETUP.md](PM2_SETUP.md) for detailed PM2 configuration.
+See [PM2 Setup](PM2-Setup) for detailed PM2 configuration.
 
 ## Verification
 
@@ -363,21 +363,21 @@ After successful installation:
 
 ### 1. Configure Additional Providers
 
-Add more providers to monitor. See [PROVIDER_SETUP.md](PROVIDER_SETUP.md).
+Add more providers to monitor. See [Provider Setup](Provider-Setup).
 
 ### 2. Set Up Authentication (Optional)
 
-Enable Keycloak for secure access. See [KEYCLOAK_SETUP.md](KEYCLOAK_SETUP.md).
+Enable Keycloak for secure access. See [Keycloak Setup](Keycloak-Setup).
 
 ### 3. Configure Notifications (Optional)
 
-Set up Discord webhooks for alerts. See [DISCORD_SETUP.md](DISCORD_SETUP.md).
+Set up Discord webhooks for alerts. See [Discord Setup](Discord-Setup).
 
 ### 4. Customize Dashboard
 
 - Themes: Light, Dark, Anime (selectable in dashboard)
 - Embedding: Configure `allow_embedding` for widget mode
-- See [EMBEDDING.md](EMBEDDING.md) for embedding options
+- See [Embedding](Embedding) for embedding options
 
 ### 5. Set Up Reverse Proxy (Optional)
 
@@ -497,7 +497,7 @@ cp config.json.example config.json
 
 If you encounter issues not covered here:
 
-1. Check [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for more solutions
+1. Check [Troubleshooting](Troubleshooting) for more solutions
 2. Review application logs
 3. Check [GitHub Issues](https://github.com/VanillyNeko/network-monitoring-tool/issues)
 4. Open a new issue with:
@@ -555,13 +555,14 @@ npm run pm2:start
 
 ## Additional Resources
 
-- [README.md](../README.md) - Main project documentation
-- [PROVIDER_SETUP.md](PROVIDER_SETUP.md) - Provider configuration guide
-- [KEYCLOAK_SETUP.md](KEYCLOAK_SETUP.md) - Authentication setup
-- [DISCORD_SETUP.md](DISCORD_SETUP.md) - Notification setup
-- [PM2_SETUP.md](PM2_SETUP.md) - Process management
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) - Common issues and solutions
-- [API.md](API.md) - API documentation
+- [Main README](https://github.com/VanillyNeko/network-monitoring-tool/blob/main/README.md) - Main project documentation
+- [Provider Setup](Provider-Setup) - Provider configuration guide
+- [Keycloak Setup](Keycloak-Setup) - Authentication setup
+- [Discord Setup](Discord-Setup) - Notification setup
+- [PM2 Setup](PM2-Setup) - Process management
+- [Troubleshooting](Troubleshooting) - Common issues and solutions
+- [API](API) - API documentation
+- [Home](Home) - Wiki index
 
 ---
 
