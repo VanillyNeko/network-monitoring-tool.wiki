@@ -8,7 +8,7 @@ Welcome to the Network Monitoring Dashboard documentation wiki. This index provi
 
 ### Getting Started
 
-- **[README.md](../README.md)** - Main project README with quick start guide
+- **[README.md](#readme)** - Main project README with quick start guide
 - **[Installation Guide](#installation)** - Step-by-step installation instructions
 - **[Quick Start Guide](#quick-start)** - Get up and running in 5 minutes
 
